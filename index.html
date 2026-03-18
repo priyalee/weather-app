@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="icon" href="cloudy.png">
+    <title>Weather App</title>
+</head>
+
+<body>
+
+    <div class="app">
+        <h1>Weather App</h1>
+
+        <input type="text" id="cityinput" placeholder="enter city">
+
+        <button onclick="getWeather()">
+            <i class="fas fa-search"></i> Search
+        </button>
+
+        <div id="weatherResult"></div>
+    </div>
+
+</body>
+
+</html>
